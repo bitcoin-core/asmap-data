@@ -60,7 +60,7 @@ Example verifying a specific epoch:
     env EPOCH=1772726379 \
       ./asmap-verify
 
-Example using a specific sigs repo and signer's attestation as the compare base:
+Example using a specific asmap-data repo and signer's attestation as the compare base:
 
     env ASMAP_DATA_REPO=/home/user/asmap-data \
         SIGNER=satoshi \
@@ -95,7 +95,7 @@ ERR: The specified ASMAP_DATA_REPO is not an existent directory:
 
     '$ASMAP_DATA_REPO'
 
-Hint: Please clone the asmap.sigs repository and point to it with the
+Hint: Please clone the asmap-data repository and point to it with the
       ASMAP_DATA_REPO environment variable.
 
 EOF
