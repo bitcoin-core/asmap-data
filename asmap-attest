@@ -210,8 +210,8 @@ ERR: No builder key found for signer '${SIGNER}':
 
     '$signer_key'
 
-Hint: The SIGNER name must match a .gpg file under builder-keys/ in the
-      asmap.sigs repository (without the .gpg extension). Available signers:
+Hint: The SIGNER name must match a .gpg file under builder-keys/ in this
+      repository (without the .gpg extension). Available signers:
 
 EOF
     if [ -d "builder-keys" ]; then
