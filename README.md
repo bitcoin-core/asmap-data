@@ -47,7 +47,7 @@ env SIGNER=<gpg-key-name>\
   ./asmap-attest
 ```
 
-This will add a `SHA256SUMS` file and a `SHA256SUMS.asc` file under the `<EPOCH>/<SIGNER>` folder.
+This will add a `SHA256SUMS` file and a `SHA256SUMS.asc` file under the `attestations/<YEAR>/<EPOCH>/<SIGNER>/` folder.
 
 #### Verifying
 
